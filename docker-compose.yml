@@ -13,7 +13,7 @@ services:
         constraints:
         - node.labels.deployment.target.scoutarr == true
       restart_policy:
-        condition: on-failure
+        condition: any
     volumes:
     - /var/lib/docker/volumes/scoutarr-swarm:/app/config
     environment:
